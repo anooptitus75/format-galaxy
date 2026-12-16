@@ -1,0 +1,26 @@
+appId: com.formatgalaxy.studio
+productName: Format Galaxy
+copyright: Format Galaxy
+directories:
+  output: release
+files:
+  - electron/**
+  - server/**
+  - dist/**
+  - package.json
+asar: false
+npmRebuild: false
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: Format-Galaxy-Setup-${version}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Format Galaxy
+  uninstallDisplayName: Format Galaxy
