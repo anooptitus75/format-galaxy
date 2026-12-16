@@ -58,6 +58,7 @@ async function createWindow() {
     minHeight: 640,
     show: false,
     backgroundColor: '#07080c',
+    icon: path.join(__dirname, '..', 'build', 'icon.ico'),
     title: 'Format Galaxy',
     autoHideMenuBar: true,
     webPreferences: {

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a111b"/>
+      <stop offset="0.55" stop-color="#070a10"/>
+      <stop offset="1" stop-color="#0e1926"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a8d8f5" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#3a5878" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a8d8f5" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a8d8f5" stop-opacity="0.55"/>
+      <stop offset="0.35" stop-color="#5f9bd0" stop-opacity="0.28"/>
+      <stop offset="0.7" stop-color="#26476e" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.42" cy="0.38" r="0.65">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#d9eefc"/>
+      <stop offset="1" stop-color="#8dc6ee"/>
+    </radialGradient>
+    <linearGradient id="ringA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8d8f5" stop-opacity="0.15"/>
+      <stop offset="0.5" stop-color="#d9eefc" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#a8d8f5" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="ringB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f9fc4" stop-opacity="0.10"/>
+      <stop offset="0.5" stop-color="#9ccbe9" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#6f9fc4" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="ringC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5c86ad" stop-opacity="0.08"/>
+      <stop offset="0.5" stop-color="#86b6da" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#5c86ad" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- App tile -->
+  <rect x="48" y="48" width="928" height="928" rx="212" fill="url(#bg)"/>
+  <rect x="48" y="48" width="928" height="928" rx="212" fill="none" stroke="url(#edge)" stroke-width="10"/>
+
+  <!-- Inner glow behind the galaxy -->
+  <circle cx="512" cy="512" r="430" fill="url(#halo)"/>
+
+  <!-- Stars -->
+  <g fill="#dbe9f6">
+    <circle cx="212" cy="236" r="7" opacity="0.85"/>
+    <circle cx="812" cy="196" r="5" opacity="0.6"/>
+    <circle cx="860" cy="392" r="8" opacity="0.8"/>
+    <circle cx="170" cy="640" r="6" opacity="0.65"/>
+    <circle cx="300" cy="828" r="9" opacity="0.55"/>
+    <circle cx="776" cy="836" r="6" opacity="0.7"/>
+    <circle cx="646" cy="164" r="4" opacity="0.55"/>
+    <circle cx="356" cy="146" r="5" opacity="0.6"/>
+  </g>
+
+  <!-- Orbit rings -->
+  <g fill="none" stroke-linecap="round">
+    <ellipse cx="512" cy="512" rx="368" ry="150" stroke="url(#ringB)" stroke-width="16" transform="rotate(-28 512 512)"/>
+    <ellipse cx="512" cy="512" rx="368" ry="150" stroke="url(#ringA)" stroke-width="20" transform="rotate(32 512 512)"/>
+    <ellipse cx="512" cy="512" rx="330" ry="118" stroke="url(#ringC)" stroke-width="12" transform="rotate(82 512 512)"/>
+  </g>
+
+  <!-- Conversion arrow on the main ring -->
+  <g transform="rotate(-28 512 512)">
+    <path d="M 812 414 L 868 512 L 742 512 Z" fill="#d9eefc"/>
+  </g>
+
+  <!-- Orbiting format dots -->
+  <circle cx="215" cy="340" r="30" fill="#7fd6a8"/>
+  <circle cx="215" cy="340" r="30" fill="none" stroke="#0a111b" stroke-width="10"/>
+  <circle cx="800" cy="660" r="30" fill="#e2a765"/>
+  <circle cx="800" cy="660" r="30" fill="none" stroke="#0a111b" stroke-width="10"/>
+  <circle cx="512" cy="826" r="26" fill="#a8d8f5"/>
+  <circle cx="512" cy="826" r="26" fill="none" stroke="#0a111b" stroke-width="10"/>
+
+  <!-- Bright core -->
+  <circle cx="512" cy="512" r="118" fill="url(#core)" opacity="0.35"/>
+  <circle cx="512" cy="512" r="66" fill="url(#core)"/>
+</svg>

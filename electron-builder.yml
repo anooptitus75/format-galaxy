@@ -3,6 +3,7 @@ productName: Format Galaxy
 copyright: Format Galaxy
 directories:
   output: release
+  buildResources: build
 files:
   - electron/**
   - server/**
@@ -11,6 +12,7 @@ files:
 asar: false
 npmRebuild: false
 win:
+  icon: build/icon.ico
   target:
     - target: nsis
       arch:
