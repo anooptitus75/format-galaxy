@@ -133,4 +133,4 @@ Options go in the query string: `pages`, `dpi`, `ocr`, `password`, `width`, `hei
 - Animated images keep their frames only for formats that support animation. Other targets keep the first frame and say so in the notes.
 - SVG output contains an embedded PNG picture, not vector tracing. BMP output has no transparency (it is flattened to white).
 - Uploads to the HTTP API are held in memory (4 GB limit). Large videos and PDFs are then handled as files on disk by FFmpeg and pdf.js.
-- The Windows installer is unsigned and uses the default Electron icon.
+- The Windows app now has its own galaxy icon. The installer is still unsigned.
